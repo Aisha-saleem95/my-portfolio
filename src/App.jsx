@@ -7,11 +7,12 @@ const projects = [
     name: 'CampusConnect',
     category: 'Full-Stack Web Application',
     description:
-      'A student community platform where students can connect, share posts, explore campus events and access learning resources.',
+      'A fully deployed student community platform where students can connect, share posts, explore campus events and access learning resources.',
     tech: ['React', 'Node.js', 'Express.js', 'MongoDB'],
     status: 'Completed',
     className: 'campus',
-    github: 'https://github.com/Aisha-saleem95/campusconnect'
+    github: 'https://github.com/Aisha-saleem95/campusconnect',
+    live: 'https://campusconnect-tau-ten.vercel.app'
   },
   {
     number: '02',
@@ -106,7 +107,6 @@ function App() {
 
         {/* HERO SECTION */}
         <section className="hero section" id="home">
-
           <div className="hero-content">
 
             <div className="availability">
@@ -133,7 +133,6 @@ function App() {
             </p>
 
             <div className="hero-buttons">
-
               <a href="#projects" className="primary-button">
                 Explore My Work <span>↗</span>
               </a>
@@ -141,11 +140,9 @@ function App() {
               <a href="#about" className="secondary-button">
                 More About Me
               </a>
-
             </div>
 
             <div className="hero-stats">
-
               <div>
                 <h3>01<span>+</span></h3>
                 <p>Completed Project</p>
@@ -160,20 +157,16 @@ function App() {
                 <h3>100<span>%</span></h3>
                 <p>Passion to Build</p>
               </div>
-
             </div>
 
           </div>
 
           <div className="hero-visual">
-
             <div className="visual-circle circle-one"></div>
             <div className="visual-circle circle-two"></div>
 
             <div className="code-card">
-
               <div className="code-top">
-
                 <div className="window-dots">
                   <i></i>
                   <i></i>
@@ -181,11 +174,9 @@ function App() {
                 </div>
 
                 <span>developer.js</span>
-
               </div>
 
               <div className="code-content">
-
                 <p>
                   <span className="purple">const</span> developer = {'{'}
                 </p>
@@ -217,16 +208,13 @@ function App() {
                 </p>
 
                 <p className="indent">]</p>
-
                 <p>{'}'}</p>
-
               </div>
 
               <div className="code-footer">
                 <span className="gold">●</span>
                 Always learning. Always building.
               </div>
-
             </div>
 
             <div className="floating-tag tag-one">
@@ -236,16 +224,12 @@ function App() {
             <div className="floating-tag tag-two">
               Creative Thinker
             </div>
-
           </div>
-
         </section>
 
         {/* TECHNOLOGY STACK */}
         <div className="tech-strip">
-
           <span>MY TECHNOLOGY STACK</span>
-
           <div>HTML5</div>
           <div>CSS3</div>
           <div>JavaScript</div>
@@ -254,32 +238,23 @@ function App() {
           <div>Express.js</div>
           <div>MongoDB</div>
           <div>Git & GitHub</div>
-
         </div>
 
         {/* ABOUT SECTION */}
         <section className="section about-section" id="about">
-
           <div className="section-heading">
-
-            <p className="eyebrow">
-              GET TO KNOW ME
-            </p>
-
+            <p className="eyebrow">GET TO KNOW ME</p>
             <h2>
               About <span>Me</span>
             </h2>
-
           </div>
 
           <div className="about-content">
-
             <div className="about-number">
               01 / ABOUT
             </div>
 
             <div>
-
               <h3>
                 Turning ideas into meaningful digital experiences.
               </h3>
@@ -307,58 +282,35 @@ function App() {
               <a href="#contact" className="text-link">
                 Let's work together ↗
               </a>
-
             </div>
-
           </div>
-
         </section>
 
         {/* SKILLS SECTION */}
         <section className="section skills-section" id="skills">
-
           <div className="section-heading">
-
-            <p className="eyebrow">
-              WHAT I WORK WITH
-            </p>
-
+            <p className="eyebrow">WHAT I WORK WITH</p>
             <h2>
               My <span>Skills</span>
             </h2>
-
           </div>
 
           <div className="skills-grid">
-
             {skills.map(skill => (
-
               <div className="skill-card" key={skill.number}>
-
                 <span>{skill.number}</span>
-
                 <h3>{skill.title}</h3>
-
                 <p>{skill.description}</p>
-
                 <div className="skill-line"></div>
-
               </div>
-
             ))}
-
           </div>
-
         </section>
 
         {/* PROJECTS SECTION */}
         <section className="section projects-section" id="projects">
-
           <div className="section-heading">
-
-            <p className="eyebrow">
-              SELECTED WORK
-            </p>
+            <p className="eyebrow">SELECTED WORK</p>
 
             <h2>
               Featured <span>Projects</span>
@@ -367,17 +319,13 @@ function App() {
             <p className="section-description">
               Explore my completed work and upcoming development projects.
             </p>
-
           </div>
 
           <div className="projects-grid">
-
             {projects.map(project => (
-
               <article className="project-card" key={project.number}>
 
                 <div className={`project-preview ${project.className}`}>
-
                   <span className="project-number">
                     {project.number}
                   </span>
@@ -389,13 +337,10 @@ function App() {
                   <span className="preview-label">
                     PROJECT PREVIEW
                   </span>
-
                 </div>
 
                 <div className="project-info">
-
                   <div className="project-meta">
-
                     <span>{project.category}</span>
 
                     <span
@@ -407,110 +352,89 @@ function App() {
                     >
                       {project.status}
                     </span>
-
                   </div>
 
                   <h3>{project.name}</h3>
-
                   <p>{project.description}</p>
 
                   <div className="project-tech">
-
                     {project.tech.map(item => (
                       <span key={item}>{item}</span>
                     ))}
-
                   </div>
 
-                  {project.github && (
+                  <div className="project-actions">
+                    {project.live && (
+                      <a
+                        className="project-link"
+                        href={project.live}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        Live Demo ↗
+                      </a>
+                    )}
 
-                    <a
-                      className="project-link"
-                      href={project.github}
-                      target="_blank"
-                      rel="noreferrer"
-                    >
-                      View Source Code ↗
-                    </a>
-
-                  )}
-
+                    {project.github && (
+                      <a
+                        className="project-link"
+                        href={project.github}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        GitHub Source ↗
+                      </a>
+                    )}
+                  </div>
                 </div>
-
               </article>
-
             ))}
-
           </div>
-
         </section>
 
         {/* SERVICES SECTION */}
         <section className="section services-section" id="services">
-
           <div className="section-heading">
-
-            <p className="eyebrow">
-              HOW I CAN HELP
-            </p>
+            <p className="eyebrow">HOW I CAN HELP</p>
 
             <h2>
               My <span>Services</span>
             </h2>
-
           </div>
 
           <div className="services-grid">
-
             <div className="service-card">
-
               <span>01</span>
-
               <h3>Web Development</h3>
-
               <p>
                 Modern, responsive and user-friendly websites
                 built with modern frontend technologies.
               </p>
-
             </div>
 
             <div className="service-card">
-
               <span>02</span>
-
               <h3>Full-Stack Development</h3>
-
               <p>
                 Complete web applications with frontend,
                 backend, database and API integration.
               </p>
-
             </div>
 
             <div className="service-card">
-
               <span>03</span>
-
               <h3>Responsive Design</h3>
-
               <p>
                 Responsive layouts designed to work smoothly
                 across desktop, tablet and mobile devices.
               </p>
-
             </div>
-
           </div>
-
         </section>
 
         {/* CONTACT SECTION */}
         <section className="contact-section section" id="contact">
-
-          <p className="eyebrow">
-            HAVE A PROJECT IN MIND?
-          </p>
+          <p className="eyebrow">HAVE A PROJECT IN MIND?</p>
 
           <h2>
             Let's Build Something <span>Great.</span>
@@ -522,7 +446,6 @@ function App() {
           </p>
 
           <div className="hero-buttons">
-
             <a
               href="mailto:aishasaleem495@gmail.com"
               className="primary-button"
@@ -547,20 +470,16 @@ function App() {
             >
               GitHub ↗
             </a>
-
           </div>
 
           <p className="contact-email">
             Email: aishasaleem495@gmail.com
           </p>
-
         </section>
-
       </main>
 
       {/* FOOTER */}
       <footer className="footer">
-
         <a href="#home" className="logo">
           AS<span>.</span>
         </a>
@@ -576,9 +495,7 @@ function App() {
         <p>
           © {new Date().getFullYear()} All Rights Reserved.
         </p>
-
       </footer>
-
     </div>
   )
 }
